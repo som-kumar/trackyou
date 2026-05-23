@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "428388970465",
+    "project_id": "trackyou-8dcb2",
+    "storage_bucket": "trackyou-8dcb2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:428388970465:android:080cfc157fe1d801bc6ca0",
+        "android_client_info": {
+          "package_name": "com.example.trackyou"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCAjXO6FP3DrDWc86vXvERwHJNkjoIugPU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
